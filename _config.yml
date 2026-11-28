@@ -85,13 +85,7 @@ googlefonts:
 - url: https://fonts.googleapis.com/css2?family=Varta&family=Lora&display=swap
 chulapa-skin:
   autothemer: true
-  vars:
-    primary: black
-    navbar-chulapa-text-color: white
-    font-family-base: Varta, sans-serif
-    headings-font-family: Lora, serif
-    navbar-chulapa-toggler-color: "#F5F5F5"
-    navbar-chulapa-toggler-border-color: transparent
+  skin: media
 
 # Content and build settings
 defaults:
