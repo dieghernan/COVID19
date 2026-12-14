@@ -13,7 +13,7 @@ header_image: "assets/img/header.png"
 excerpt: Mapas y gráficos históricos sobre la COVID-19 en España. Proyecto sin actualizaciones.
 project_links:
     - url: https://github.com/dieghernan/COVID19/
-      icon: fab fa-github my-3
+      icon: bi bi-github
       label: Ver en GitHub
 output: 
   md_document:
