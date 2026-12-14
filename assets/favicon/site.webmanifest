@@ -1,6 +1,6 @@
 {
-    "name": "COVID19",
-    "short_name": "COVID19",
+    "name": "COVID-19 en España",
+    "short_name": "COVID-19",
     "icons": [
         {
             "src": "https://dieghernan.github.io/COVID19/assets/favicon/android-chrome-192x192.png",

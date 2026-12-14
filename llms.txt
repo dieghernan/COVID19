@@ -1,4 +1,4 @@
-# COVID19 en España
+# COVID-19 en España
 
 > Proyecto histórico de dieghernan para visualizar la evolución geográfica de la pandemia de COVID-19 en España mediante mapas generados con R.
 
