@@ -1,6 +1,6 @@
 {
   "version": "https://jsonfeed.org/version/1.1",
-  "title": "COVID19 en España",
+  "title": "COVID-19 en España",
   "home_page_url": "https://dieghernan.github.io/COVID19/",
   "feed_url": "https://dieghernan.github.io/COVID19/feed.json",
   "language": "es-ES",

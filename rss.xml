@@ -6,18 +6,18 @@
   xmlns:atom="http://www.w3.org/2005/Atom"
   xmlns:media="http://search.yahoo.com/mrss/">
   <channel>
-    <title>COVID19 en España | Archivo de visualizaciones históricas</title>
+    <title>COVID-19 en España | Archivo de visualizaciones históricas</title>
     <generator>chulapa2</generator>
     <link>https://dieghernan.github.io/COVID19/</link>
     <description>Archivo de mapas y gráficos históricos sobre la COVID-19 en España. Proyecto sin actualizaciones.</description>
     <language>es-ES</language>
     <copyright>(c) 2026, dieghernan</copyright>
-    <lastBuildDate>Mon, 14 Dec 2026 15:40:13 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 15:48:12 +0100</lastBuildDate>
     <category>blog</category>
     <ttl>60</ttl>
     <atom:link href="https://dieghernan.github.io/COVID19/rss.xml" rel="self" type="application/rss+xml" />
     <image>
-      <title>COVID19 en España | Archivo de visualizaciones históricas</title>
+      <title>COVID-19 en España | Archivo de visualizaciones históricas</title>
       <url>https://dieghernan.github.io/COVID19/assets/img/social-preview.jpg</url>
       <link>https://dieghernan.github.io/COVID19/</link>
       <description>Archivo de mapas y gráficos históricos sobre la COVID-19 en España. Proyecto sin actualizaciones.</description>
