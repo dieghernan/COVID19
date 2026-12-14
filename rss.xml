@@ -7,19 +7,19 @@
   xmlns:media="http://search.yahoo.com/mrss/">
   <channel>
     <title>COVID19 en España | Archivo de visualizaciones históricas</title>
-    <generator>(c) Chulapa Jekyll Theme RSS generator</generator>
-    <link>https://dieghernan.github.io/COVID19</link>
+    <generator>chulapa2</generator>
+    <link>https://dieghernan.github.io/COVID19/</link>
     <description>Archivo de mapas y gráficos históricos sobre la COVID-19 en España. Proyecto sin actualizaciones.</description>
     <language>es-ES</language>
     <copyright>(c) 2026, dieghernan</copyright>
-    <lastBuildDate>Fri, 11 Dec 2026 06:19:19 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 15:40:13 +0100</lastBuildDate>
     <category>blog</category>
     <ttl>60</ttl>
     <atom:link href="https://dieghernan.github.io/COVID19/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <title>COVID19 en España | Archivo de visualizaciones históricas</title>
       <url>https://dieghernan.github.io/COVID19/assets/img/social-preview.jpg</url>
-      <link>https://dieghernan.github.io/COVID19</link>
+      <link>https://dieghernan.github.io/COVID19/</link>
       <description>Archivo de mapas y gráficos históricos sobre la COVID-19 en España. Proyecto sin actualizaciones.</description>
     </image>
     
