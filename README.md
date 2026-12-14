@@ -32,7 +32,7 @@ El código y la documentación se distribuyen bajo la licencia [**MIT License**]
 Puedes comunicar errores del archivo mediante el
 [buzón de sugerencias](https://github.com/dieghernan/COVID19/issues/new/choose).
 
-Sitio creado con [**Chulapa**](https://dieghernan.github.io/chulapa/) para **Jekyll**.
+Sitio creado con [**chulapa2**](https://dieghernan.github.io/chulapa2/) para **Jekyll**.
 
 ![Animación histórica de los casos de COVID-19 en España.](./assets/Casos.gif)
 

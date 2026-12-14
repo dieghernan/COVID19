@@ -1,19 +1,19 @@
 ---
 title: "COVID-19 en España"
-og_image: https://dieghernan.github.io/COVID19/assets/img/social-preview.jpg
-og_image_alt: COVID-19 en España. Archivo de mapas y gráficos históricos de abril
+social_image: https://dieghernan.github.io/COVID19/assets/img/social-preview.jpg
+social_image_alt: COVID-19 en España. Archivo de mapas y gráficos históricos de abril
   de 2020, con un mapa de municipios sobre fondo oscuro.
-og_image_width: 1200
-og_image_height: 630
-og_image_type: image/jpeg
+social_image_width: 1200
+social_image_height: 630
+social_image_type: image/jpeg
 subtitle: "Archivo de visualizaciones históricas"
 show_toc: true
 h_max: 2
-header_img: "assets/img/header.png"
+header_image: "assets/img/header.png"
 excerpt: Mapas y gráficos históricos sobre la COVID-19 en España. Proyecto sin actualizaciones.
 project_links:
     - url: https://github.com/dieghernan/COVID19/
-      icon: fab fa-github my-2
+      icon: fab fa-github my-3
       label: Ver en GitHub
 output: 
   md_document:

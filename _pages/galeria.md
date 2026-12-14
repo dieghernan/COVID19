@@ -12,8 +12,8 @@ h_max: 2
 
 {% include_cached snippets/masonry.html internal="casos" index_sort="basename" %}
 
-<div class="text-right">
-      <a href="#toc" class="btn btn-lg border-0 chulapa-text-body-color"><i class="fa fa-chevron-up fa-lg" aria-hidden="true"></i><span class="sr-only">Volver al índice</span></a>
+<div class="text-end">
+  <a href="#chulapa-toc" class="btn btn-lg border-0 fg-body"><i class="bi bi-chevron-up" aria-hidden="true"></i><span class="visually-hidden">Volver al índice</span></a>
 </div>
 - - - 
 
@@ -22,8 +22,8 @@ h_max: 2
 
 {% include_cached snippets/masonry.html internal="hospitalizados" index_sort="basename" %}
 
-<div class="text-right">
-      <a href="#toc" class="btn btn-lg border-0 chulapa-text-body-color"><i class="fa fa-chevron-up fa-lg" aria-hidden="true"></i><span class="sr-only">Volver al índice</span></a>
+<div class="text-end">
+  <a href="#chulapa-toc" class="btn btn-lg border-0 fg-body"><i class="bi bi-chevron-up" aria-hidden="true"></i><span class="visually-hidden">Volver al índice</span></a>
 </div>
 - - -
 
@@ -32,8 +32,8 @@ h_max: 2
 
 {% include_cached snippets/masonry.html internal="contagios" index_sort="basename" %}
 
-<div class="text-right">
-      <a href="#toc" class="btn btn-lg border-0 chulapa-text-body-color"><i class="fa fa-chevron-up fa-lg" aria-hidden="true"></i><span class="sr-only">Volver al índice</span></a>
+<div class="text-end">
+  <a href="#chulapa-toc" class="btn btn-lg border-0 fg-body"><i class="bi bi-chevron-up" aria-hidden="true"></i><span class="visually-hidden">Volver al índice</span></a>
 </div>
 - - - 
 
@@ -42,6 +42,6 @@ h_max: 2
 
 {% include_cached snippets/masonry.html internal="fallecidos" index_sort="basename" %}
 
-<div class="text-right">
-      <a href="#toc" class="btn btn-lg border-0 chulapa-text-body-color"><i class="fa fa-chevron-up fa-lg" aria-hidden="true"></i><span class="sr-only">Volver al índice</span></a>
+<div class="text-end">
+  <a href="#chulapa-toc" class="btn btn-lg border-0 fg-body"><i class="bi bi-chevron-up" aria-hidden="true"></i><span class="visually-hidden">Volver al índice</span></a>
 </div>

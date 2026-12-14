@@ -1,9 +1,10 @@
 # Site configuration
-remote_theme: dieghernan/chulapa
+remote_theme: dieghernan/chulapa2
 
 # Site identity and SEO
-locale: es-ES
+lang: es-ES
 title: COVID19 en España
+title_separator: "|"
 subtitle: Archivo de visualizaciones históricas
 description: Archivo de mapas y gráficos históricos sobre la COVID-19 en España. Proyecto
   sin actualizaciones.
@@ -13,12 +14,12 @@ repository: dieghernan/COVID19
 timezone: Europe/Madrid
 
 # Sharing images
-og_image: https://dieghernan.github.io/COVID19/assets/img/social-preview.jpg
-og_image_alt: COVID-19 en España. Archivo de mapas y gráficos históricos de abril
+social_image: https://dieghernan.github.io/COVID19/assets/img/social-preview.jpg
+social_image_alt: COVID-19 en España. Archivo de mapas y gráficos históricos de abril
   de 2020, con un mapa de municipios sobre fondo oscuro.
-og_image_width: 1200
-og_image_height: 630
-og_image_type: image/jpeg
+social_image_width: 1200
+social_image_height: 630
+social_image_type: image/jpeg
 
 # Author and publisher
 author:
@@ -26,6 +27,7 @@ author:
   url: https://dieghernan.github.io/
   avatar: https://dieghernan.github.io/assets/img/site/avatar.png
   location: Madrid, España
+  x_handle: dhernangomez
   links:
   - url: https://x.com/dhernangomez
     icon: fab fa-square-x-twitter
@@ -51,6 +53,9 @@ publisher:
   url: https://dieghernan.github.io/
   image: https://dieghernan.github.io/assets/img/site/avatar.png
 
+# Icons. Font Awesome Free covers the ORCID, R and blog icons.
+fa_version: 7
+
 # Analytics
 gtag_id: G-5JHYDPSL0K
 
@@ -62,7 +67,8 @@ navbar:
   nav:
   - title: Galería
     url: "/Galeria"
-  - title: <i class="fab fa-github mr-1" aria-hidden="true"></i><span class="d-none">GitHub</span><span class="sr-only">GitHub repo of this project</span>
+  - title: <i class="fab fa-github me-1" aria-hidden="true"></i><span class="visually-hidden">Repositorio
+      de este proyecto en GitHub</span>
     url: https://github.com/dieghernan/COVID19
 
 footer:
@@ -81,7 +87,7 @@ footer:
     url: https://rpubs.com/dieghernan
 
 # Appearance
-googlefonts:
+google_fonts:
 - url: https://fonts.googleapis.com/css2?family=Varta&family=Lora&display=swap
 chulapa-skin:
   autothemer: true
@@ -113,12 +119,6 @@ defaults:
     image_col: hospitalizados
 include:
 - _pages
-compress_html:
-  clippings: all
-  blanklines: true
-markdown: kramdown
-highlighter: rouge
-lsi: false
 excerpt_separator: "\n\n"
 kramdown:
   input: GFM
@@ -129,33 +129,24 @@ kramdown:
   entity_output: as_char
   toc_levels: 1..6
   smart_quotes: lsquo,rsquo,ldquo,rdquo
-  enable_coderay: false
-incremental: false
+# Source material, not published content. Jekyll already leaves out the
+# Gemfile, its lockfile, vendor/bundle and dotfiles.
 exclude:
 - scripts
 - README.md
-- Gemfile
 - vendor
 - index.Rmd
 - R/
 - assets/data/
 - LICENSE
 - AGENTS.md
-- Gemfile.lock
-- ".bundle"
+- "*.Rproj"
 plugins:
 - jekyll-remote-theme
 - jekyll-github-metadata
 - jekyll-include-cache
 - jekyll-sitemap
+# Dart Sass compiles the theme stylesheets and assets/css/custom.scss.
 sass:
-  sass_dir: _sass
   style: compressed
-  quiet_deps: true
-  silence_deprecations:
-  - import
-  - global-builtin
-  - color-functions
-  - abs-percent
-  - function-units
-  - if-function
+  sourcemap: never # Without it, Jekyll also publishes a .map file per stylesheet.
