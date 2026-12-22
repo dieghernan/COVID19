@@ -7,8 +7,8 @@ social_image_width: 1200
 social_image_height: 630
 social_image_type: image/jpeg
 subtitle: "Archivo de visualizaciones históricas"
-show_toc: true
-h_max: 2
+show_sidetoc: true
+h_max: 3
 header_image: "assets/img/header.png"
 excerpt: Mapas y gráficos históricos sobre la COVID-19 en España. Proyecto sin actualizaciones.
 project_links:
@@ -111,5 +111,4 @@ utiliza la [galería de mapas]({{ '/Galeria' | relative_url }}).
 
 ------------------------------------------------------------------------
 
-*Generado {% include snippets/datetranslate.html  date="22 July 2020
-17:27:34 CEST" %} con* **RStudio**.
+*Generado el {% include snippets/datetranslate.html date="22 de July de 2020" %} con* **RStudio**.

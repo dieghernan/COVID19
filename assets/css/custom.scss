@@ -1,13 +1,5 @@
 ---
 ---
-// Four gallery columns from Bootstrap 6's xl breakpoint. The theme sets two
-// on phones and three from md, which fit the narrower column at lg.
-@media (width >= 1280px) {
-  .chulapa-masonry {
-    column-count: 4;
-  }
-}
-
 // ORCID's official icon for iDs that were typed in rather than authenticated,
 // unaltered and at least 16px, as its display guidelines ask.
 // https://info.orcid.org/documentation/integration-guide/orcid-id-display-guidelines/
