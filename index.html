@@ -208,7 +208,7 @@
         </div>
       </nav>
     </header>
-    <main class="h-entry" id="chulapa-content" tabindex="-1">
+    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc" id="chulapa-content" tabindex="-1">
       <a class="u-url" href="https://dieghernan.github.io/COVID19/" hidden>https://dieghernan.github.io/COVID19/</a>
       <data class="u-photo u-featured" value="https://dieghernan.github.io/COVID19/assets/img/social-preview.jpg" hidden></data>
       <span class="p-author h-card" hidden>
@@ -251,10 +251,7 @@
           </div>
         </div>
         <div class="row justify-content-center">
-          <article class="lg:col-8 py-5" data-bs-spy="scroll" data-bs-target="#chulapa-toc">
-            <nav class="chulapa-toc bg-1 rounded-5 py-3 px-5 mb-5" id="chulapa-toc" aria-label="Índice">
-              <ul class="nav flex-column"><li class="nav-item d-block"><a href="#el-proyecto" class="nav-link justify-content-start px-0 py-1">El proyecto</a></li><li class="nav-item d-block"><a href="#últimos-datos" class="nav-link justify-content-start px-0 py-1">Datos históricos</a></li><li class="nav-item d-block"><a href="#evolución" class="nav-link justify-content-start px-0 py-1">Evolución</a></li></ul>
-            </nav>
+          <article class="lg:col-8 lg:offset-2 py-5">
             <div class="e-content">
               <p><em>Datos publicados el 9 de abril de 2020</em></p>
 
@@ -340,11 +337,29 @@ utiliza la <a href="/COVID19/Galeria">galería de mapas</a>.</p>
 
 <hr />
 
-<p><em>Generado 22 julio 2020
-17:27:34 cest con</em> <strong>RStudio</strong>.</p>
+<p><em>Generado el 22 de julio de 2020 con</em> <strong>RStudio</strong>.</p>
 
             </div>
           </article>
+          <div class="chulapa-sidetoc lg:col-2 print:d-none">
+            <div class="chulapa-sidetoc-toggle d-flex justify-content-center lg:d-none">
+              <button class="btn-solid theme-inverse rounded-pill" type="button"
+                      data-bs-toggle="drawer" data-bs-target="#chulapa-sidetoc" aria-controls="chulapa-sidetoc">
+                <i class="bi bi-list" aria-hidden="true"></i>En esta página
+              </button>
+            </div>
+            <dialog class="lg:drawer drawer-bottom" id="chulapa-sidetoc" aria-labelledby="chulapa-sidetoc-title">
+              <div class="drawer-header">
+                <h2 class="drawer-title" id="chulapa-sidetoc-title">En esta página</h2>
+                <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Cerrar el índice"></button>
+              </div>
+              <div class="drawer-body">
+                <nav id="sidetoc" aria-label="Índice lateral">
+                  <ul class="nav flex-column"><li class="nav-item d-block"><a href="#el-proyecto" class="nav-link">El proyecto</a></li><li class="nav-item d-block"><a href="#últimos-datos" class="nav-link">Datos históricos</a><ul class="nav flex-column"><li class="nav-item d-block"><a href="#total-casos-por-situación-en-españa" class="nav-link">Casos por situación en España</a></li><li class="nav-item d-block"><a href="#hospitalizados-por-100000-habitantes" class="nav-link">Hospitalizaciones por 100.000 habitantes</a></li><li class="nav-item d-block"><a href="#contagios-en-españa" class="nav-link">Contagios en España</a></li><li class="nav-item d-block"><a href="#fallecidos-en-españa" class="nav-link">Fallecidos en España</a></li></ul></li><li class="nav-item d-block"><a href="#evolución" class="nav-link">Evolución</a><ul class="nav flex-column"><li class="nav-item d-block"><a href="#evolución-casos-en-españa" class="nav-link">Evolución de los casos en España</a></li><li class="nav-item d-block"><a href="#evolución-hospitalizados-por-100000-habitantes" class="nav-link">Evolución de las hospitalizaciones por 100.000 habitantes</a></li><li class="nav-item d-block"><a href="#evolución-contagios-en-españa" class="nav-link">Evolución de los contagios en España</a></li><li class="nav-item d-block"><a href="#evolución-fallecidos-en-españa" class="nav-link">Evolución de los fallecimientos en España</a></li></ul></li></ul>
+                </nav>
+              </div>
+            </dialog>
+          </div>
         </div>
       </div>
     </main>
@@ -374,5 +389,6 @@ utiliza la <a href="/COVID19/Galeria">galería de mapas</a>.</p>
     <script type="module" data-bootstrap-bundle src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
             integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
     <script type="module" src="https://dieghernan.github.io/COVID19/assets/js/navbar.js"></script>
+    <script type="module" src="https://dieghernan.github.io/COVID19/assets/js/sidetoc.js"></script>
   </body>
 </html>

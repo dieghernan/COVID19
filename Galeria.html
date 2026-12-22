@@ -133,7 +133,7 @@
         </div>
       </nav>
     </header>
-    <main class="h-entry" id="chulapa-content" tabindex="-1">
+    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc" id="chulapa-content" tabindex="-1">
       <a class="u-url" href="https://dieghernan.github.io/COVID19/Galeria" hidden>https://dieghernan.github.io/COVID19/Galeria</a>
       <data class="u-photo u-featured" value="https://dieghernan.github.io/COVID19/assets/img/social-preview.jpg" hidden></data>
       <span class="p-author h-card" hidden>
@@ -165,10 +165,7 @@
           </div>
         </div>
         <div class="row justify-content-center">
-          <article class="lg:col-8 py-5" data-bs-spy="scroll" data-bs-target="#chulapa-toc">
-            <nav class="chulapa-toc bg-1 rounded-5 py-3 px-5 mb-5" id="chulapa-toc" aria-label="Índice">
-              <ul class="nav flex-column"><li class="nav-item d-block"><a href="#evolución-casos-en-españa" class="nav-link justify-content-start px-0 py-1">Evolución de los casos en España</a></li><li class="nav-item d-block"><a href="#evolución-hospitalizados-por-100000-habitantes" class="nav-link justify-content-start px-0 py-1">Evolución de las hospitalizaciones por 100.000 habitantes</a></li><li class="nav-item d-block"><a href="#evolución-contagios-en-españa" class="nav-link justify-content-start px-0 py-1">Evolución de los contagios en España</a></li><li class="nav-item d-block"><a href="#evolución-fallecidos-en-españa" class="nav-link justify-content-start px-0 py-1">Evolución de los fallecimientos en España</a></li></ul>
-            </nav>
+          <article class="lg:col-8 lg:offset-2 py-5">
             <div class="e-content">
               <h2 id="evolución-casos-en-españa" aria-label="Evolución de los casos en España">Evolución de los casos en España<a href="#evolución-casos-en-españa" class="chulapa-heading-anchor" title="Enlace permanente a Evolución de los casos en España"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Enlace permanente a Evolución de los casos en España</span></a></h2>
 
@@ -271,9 +268,6 @@
   </a>
 </div>
 
-<div class="text-end">
-  <a href="#chulapa-toc" class="btn btn-lg border-0 fg-body"><i class="bi bi-chevron-up" aria-hidden="true"></i><span class="visually-hidden">Volver al índice</span></a>
-</div>
 <hr />
 
 <h2 id="evolución-hospitalizados-por-100000-habitantes" aria-label="Evolución de las hospitalizaciones por 100.000 habitantes">Evolución de las hospitalizaciones por 100.000 habitantes<a href="#evolución-hospitalizados-por-100000-habitantes" class="chulapa-heading-anchor" title="Enlace permanente a Evolución de las hospitalizaciones por 100.000 habitantes"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Enlace permanente a Evolución de las hospitalizaciones por 100.000 habitantes</span></a></h2>
@@ -428,9 +422,6 @@
   </a>
 </div>
 
-<div class="text-end">
-  <a href="#chulapa-toc" class="btn btn-lg border-0 fg-body"><i class="bi bi-chevron-up" aria-hidden="true"></i><span class="visually-hidden">Volver al índice</span></a>
-</div>
 <hr />
 
 <h2 id="evolución-contagios-en-españa" aria-label="Evolución de los contagios en España">Evolución de los contagios en España<a href="#evolución-contagios-en-españa" class="chulapa-heading-anchor" title="Enlace permanente a Evolución de los contagios en España"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Enlace permanente a Evolución de los contagios en España</span></a></h2>
@@ -585,9 +576,6 @@
   </a>
 </div>
 
-<div class="text-end">
-  <a href="#chulapa-toc" class="btn btn-lg border-0 fg-body"><i class="bi bi-chevron-up" aria-hidden="true"></i><span class="visually-hidden">Volver al índice</span></a>
-</div>
 <hr />
 
 <h2 id="evolución-fallecidos-en-españa" aria-label="Evolución de los fallecimientos en España">Evolución de los fallecimientos en España<a href="#evolución-fallecidos-en-españa" class="chulapa-heading-anchor" title="Enlace permanente a Evolución de los fallecimientos en España"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Enlace permanente a Evolución de los fallecimientos en España</span></a></h2>
@@ -742,12 +730,27 @@
   </a>
 </div>
 
-<div class="text-end">
-  <a href="#chulapa-toc" class="btn btn-lg border-0 fg-body"><i class="bi bi-chevron-up" aria-hidden="true"></i><span class="visually-hidden">Volver al índice</span></a>
-</div>
-
             </div>
           </article>
+          <div class="chulapa-sidetoc lg:col-2 print:d-none">
+            <div class="chulapa-sidetoc-toggle d-flex justify-content-center lg:d-none">
+              <button class="btn-solid theme-inverse rounded-pill" type="button"
+                      data-bs-toggle="drawer" data-bs-target="#chulapa-sidetoc" aria-controls="chulapa-sidetoc">
+                <i class="bi bi-list" aria-hidden="true"></i>En esta página
+              </button>
+            </div>
+            <dialog class="lg:drawer drawer-bottom" id="chulapa-sidetoc" aria-labelledby="chulapa-sidetoc-title">
+              <div class="drawer-header">
+                <h2 class="drawer-title" id="chulapa-sidetoc-title">En esta página</h2>
+                <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Cerrar el índice"></button>
+              </div>
+              <div class="drawer-body">
+                <nav id="sidetoc" aria-label="Índice lateral">
+                  <ul class="nav flex-column"><li class="nav-item d-block"><a href="#evolución-casos-en-españa" class="nav-link">Evolución de los casos en España</a></li><li class="nav-item d-block"><a href="#evolución-hospitalizados-por-100000-habitantes" class="nav-link">Evolución de las hospitalizaciones por 100.000 habitantes</a></li><li class="nav-item d-block"><a href="#evolución-contagios-en-españa" class="nav-link">Evolución de los contagios en España</a></li><li class="nav-item d-block"><a href="#evolución-fallecidos-en-españa" class="nav-link">Evolución de los fallecimientos en España</a></li></ul>
+                </nav>
+              </div>
+            </dialog>
+          </div>
         </div>
       </div>
     </main>
@@ -786,5 +789,6 @@
             data-viewer-previous="Anterior"
             data-viewer-next="Siguiente"
             data-viewer-error="No se puede cargar la imagen."></script>
+    <script type="module" src="https://dieghernan.github.io/COVID19/assets/js/sidetoc.js"></script>
   </body>
 </html>
