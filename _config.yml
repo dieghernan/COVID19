@@ -45,7 +45,7 @@ author:
       icon: bi bi-stack-overflow
       label: Stack Overflow
     - url: https://orcid.org/0000-0001-8457-4658
-      icon: bi bi-person-vcard
+      icon: icon-orcid
       label: ORCID
 publisher:
   type: Person
@@ -87,8 +87,6 @@ footer:
       url: https://bsky.app/profile/dieghernan.bsky.social
 
 # Appearance
-google_fonts:
-- url: https://fonts.googleapis.com/css2?family=Varta&family=Lora&display=swap
 chulapa-skin:
   autothemer: true
   skin: media
