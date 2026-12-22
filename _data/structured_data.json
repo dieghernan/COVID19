@@ -2,7 +2,7 @@
   "creator": {
     "@type": "Person",
     "@id": "https://dieghernan.github.io/#author",
-    "name": "Diego Hernangómez",
+    "name": "dieghernan",
     "url": "https://dieghernan.github.io/",
     "sameAs": "https://orcid.org/0000-0001-8457-4658"
   },
@@ -45,7 +45,7 @@
         "alternateName": "ISCIII"
       }
     },
-    "creditText": "Datos originales: Instituto de Salud Carlos III. Procesamiento y visualizaciones: Diego Hernangómez.",
+    "creditText": "Datos originales: Instituto de Salud Carlos III. Procesamiento y visualizaciones: dieghernan.",
     "keywords": [
       "COVID-19",
       "España",
