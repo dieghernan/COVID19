@@ -58,13 +58,13 @@ gtag_id: G-5JHYDPSL0K
 
 # Navigation
 navbar:
-  expand: always
+  expand: sm
   brand:
     title: COVID-19 en España
   nav:
   - title: Galería
     url: "/Galeria"
-  - title: <i class="bi bi-github me-1" aria-hidden="true"></i><span
+  - title: <i class="bi bi-github me-1" aria-hidden="true"></i><span class="sm:d-none" aria-hidden="true">GitHub</span><span
       class="visually-hidden">Repositorio en GitHub</span>
     url: https://github.com/dieghernan/COVID19
 
