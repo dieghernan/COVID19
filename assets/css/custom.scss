@@ -1,8 +1,8 @@
 ---
 ---
-// Four gallery columns on wide screens. The theme sets two on phones and
-// three on tablets.
-@media (width >= 992px) {
+// Four gallery columns from Bootstrap 6's xl breakpoint. The theme sets two
+// on phones and three from md, which fit the narrower column at lg.
+@media (width >= 1280px) {
   .chulapa-masonry {
     column-count: 4;
   }
