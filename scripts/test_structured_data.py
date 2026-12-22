@@ -52,7 +52,7 @@ class StructuredDataTests(unittest.TestCase):
         self.assertEqual(download["encodingFormat"], "text/csv")
         path = unquote(urlparse(download["contentUrl"]).path).removeprefix("/COVID19/")
         self.assertEqual(path, "assets/data/COVIDEsp_actual.csv")
-        self.assertTrue((ROOT / path).is_file())
+        self.assertTrue((ROOT / "_site" / path).is_file(), "the site does not publish the download")
 
 
 if __name__ == "__main__":

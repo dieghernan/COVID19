@@ -117,6 +117,7 @@ defaults:
     image_col: hospitalizados
 include:
 - _pages
+- assets/data/COVIDEsp_actual.csv # The download in the dataset metadata.
 excerpt_separator: "\n\n"
 kramdown:
   input: GFM
@@ -135,10 +136,14 @@ exclude:
 - vendor
 - index.Rmd
 - R/
-- assets/data/
+- assets/data/*
 - LICENSE
 - AGENTS.md
 - "*.Rproj"
+# Images that no page shows. They stay in the repository.
+- assets/RatioNuevosCasos*
+- assets/png/RatioNuevosCasos/
+- assets/img/github-preview.jpg
 plugins:
 - jekyll-remote-theme
 - jekyll-github-metadata
