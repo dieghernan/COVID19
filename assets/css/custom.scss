@@ -1,6 +1,9 @@
 ---
 ---
-// Four columns in the gallery, as in the chulapa version of the site.
-.chulapa-masonry {
-  column-count: 4;
+// Four gallery columns on wide screens. The theme sets two on phones and
+// three on tablets.
+@media (width >= 992px) {
+  .chulapa-masonry {
+    column-count: 4;
+  }
 }
