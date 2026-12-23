@@ -1,19 +1,38 @@
 {
     "name": "COVID-19 en España",
     "short_name": "COVID-19",
-    "icons": [
-        {
-            "src": "https://dieghernan.github.io/COVID19/assets/favicon/android-chrome-192x192.png",
-            "sizes": "192x192",
-            "type": "image/png"
-        },
-        {
-            "src": "https://dieghernan.github.io/COVID19/assets/favicon/android-chrome-384x384.png",
-            "sizes": "384x384",
-            "type": "image/png"
-        }
-    ],
+    "description": "Archivo de mapas y gráficos históricos sobre la COVID-19 en España.",
+    "lang": "es-ES",
+    "id": "/COVID19/",
+    "start_url": "/COVID19/",
+    "scope": "/COVID19/",
+    "display": "standalone",
     "theme_color": "#ffffff",
     "background_color": "#ffffff",
-    "display": "standalone"
+    "icons": [
+        {
+            "src": "/COVID19/assets/favicon/android-chrome-192x192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "/COVID19/assets/favicon/android-chrome-384x384.png",
+            "sizes": "384x384",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "/COVID19/assets/favicon/maskable-512x512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "/COVID19/assets/favicon/maskable-512x512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
 }
