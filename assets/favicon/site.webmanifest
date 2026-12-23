@@ -7,7 +7,7 @@
     "start_url": "/COVID19/",
     "scope": "/COVID19/",
     "display": "standalone",
-    "theme_color": "#ffffff",
+    "theme_color": "#d9230f",
     "background_color": "#ffffff",
     "icons": [
         {

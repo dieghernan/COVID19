@@ -89,7 +89,7 @@ footer:
 # Appearance
 chulapa-skin:
   autothemer: true
-  skin: media
+  skin: simplex
 
 # Content and build settings
 defaults:
