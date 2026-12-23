@@ -133,7 +133,6 @@ kramdown:
 exclude:
 - scripts
 - README.md
-- vendor
 - index.Rmd
 - R/
 - assets/data/*
