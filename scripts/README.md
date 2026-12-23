@@ -1,7 +1,8 @@
 # Social cards
 
 `social-card.html` uses the existing `assets/img/header.png` municipality map,
-the bundled Varta and Lora fonts and a black and white palette.
+the site's Instrument Sans font, from Google Fonts, and a black and white
+palette.
 The red dots show municipalities from the original illustration.
 
 Serve the repository root over HTTP. Open `scripts/social-card.html`, wait
