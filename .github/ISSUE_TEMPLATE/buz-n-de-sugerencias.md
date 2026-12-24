@@ -8,4 +8,4 @@ assignees: ''
 ---
 
 **Sugerencias**
-Añade tus comentarios, sugerencias de nuevas visualizaciones o sobre cuaquier otro asunto relacionado con este projecto.
+Añade tus comentarios, sugerencias de nuevas visualizaciones o sobre cualquier otro asunto relacionado con este proyecto.

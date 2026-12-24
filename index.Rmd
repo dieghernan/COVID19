@@ -51,9 +51,6 @@ GIF. La página conserva mapas históricos y ya no se actualiza. El archivo de
 imágenes PNG diarias se encuentra en [este
 repositorio](https://github.com/dieghernan/COVID19/tree/master/assets/png).
 
-- [Datos históricos](#últimos-datos)
-- [Evolución](#evolución)
-
 [Consultar los datos históricos del repositorio](https://github.com/dieghernan/COVID19/tree/master/assets/data).
 
 **Fuente de datos**
