@@ -12,3 +12,8 @@
   background: url("../img/orcid.svg") center / contain no-repeat;
   forced-color-adjust: none;
 }
+
+// All daily maps are square. Reserve their space before CSS balances the columns.
+.chulapa-masonry-img {
+  aspect-ratio: 1;
+}

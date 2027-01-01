@@ -44,7 +44,7 @@ repositorio](https://github.com/dieghernan/COVID19/tree/master/assets/png).
     (ISCIII)](https://covid19.isciii.es/).
 -   © EuroGeographics para los límites administrativos.
 -   Datos de población extraídos mediante el paquete
-    [**eurostat**](http://ropengov.github.io/eurostat) (© Leo Lahti, Janne
+    [**eurostat**](https://ropengov.github.io/eurostat/) (© Leo Lahti, Janne
     Huovari, Markus Kainu, Przemyslaw Biecek. Retrieval and analysis of
     Eurostat open data with the eurostat package. [R Journal
     9(1):385-392, 2017.](https://journal.r-project.org/archive/2017/RJ-2017-019/index.html))
@@ -89,22 +89,34 @@ utiliza la [galería de mapas]({{ '/Galeria' | relative_url }}).
 ### Evolución de los casos en España
 {: id="evolución-casos-en-españa"}
 
-![Animación histórica de los casos de COVID-19 en España.](./assets/Casos.gif){: width="500" height="500" loading="lazy"}
+<details>
+<summary>Animación de casos</summary>
+<img src="./assets/Casos.gif" alt="Animación histórica de los casos de COVID-19 en España." width="500" height="500" loading="lazy">
+</details>
 
 ### Evolución de las hospitalizaciones por 100.000 habitantes
 {: id="evolución-hospitalizados-por-100000-habitantes"}
 
-![Animación histórica de hospitalizaciones por 100.000 habitantes en España.](./assets/RatioHosp.gif){: width="500" height="500" loading="lazy"}
+<details>
+<summary>Animación de hospitalizaciones</summary>
+<img src="./assets/RatioHosp.gif" alt="Animación histórica de hospitalizaciones por 100.000 habitantes en España." width="500" height="500" loading="lazy">
+</details>
 
 ### Evolución de los contagios en España
 {: id="evolución-contagios-en-españa"}
 
-![Animación histórica de contagios de COVID-19 en España.](./assets/Contagios.gif){: width="500" height="500" loading="lazy"}
+<details>
+<summary>Animación de contagios</summary>
+<img src="./assets/Contagios.gif" alt="Animación histórica de contagios de COVID-19 en España." width="500" height="500" loading="lazy">
+</details>
 
 ### Evolución de los fallecimientos en España
 {: id="evolución-fallecidos-en-españa"}
 
-![Animación histórica de fallecimientos por COVID-19 en España.](./assets/Fallecidos.gif){: width="500" height="500" loading="lazy"}
+<details>
+<summary>Animación de fallecimientos</summary>
+<img src="./assets/Fallecidos.gif" alt="Animación histórica de fallecimientos por COVID-19 en España." width="500" height="500" loading="lazy">
+</details>
 
 ------------------------------------------------------------------------
 
