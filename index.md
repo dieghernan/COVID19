@@ -65,20 +65,20 @@ Datos históricos
 ### Casos por situación en España
 {: id="total-casos-por-situación-en-españa"}
 
-![Mapa histórico de casos de COVID-19 por comunidad autónoma, con recuperados, casos activos y fallecidos. La imagen muestra el 8 de abril de 2020.](./assets/CasosAct.png)
+![Mapa histórico de casos de COVID-19 por comunidad autónoma, con recuperados, casos activos y fallecidos. La imagen muestra el 8 de abril de 2020.](./assets/CasosAct.png){: width="500" height="500" loading="lazy"}
 
 ### Hospitalizaciones por 100.000 habitantes
 {: id="hospitalizados-por-100000-habitantes"}
 
-![Mapa histórico de hospitalizaciones por 100.000 habitantes en España.](./assets/RatioHospAct.png)
+![Mapa histórico de hospitalizaciones por 100.000 habitantes en España.](./assets/RatioHospAct.png){: width="500" height="500" loading="lazy"}
 
 ### Contagios en España
 
-![Mapa histórico de contagios de COVID-19 en España.](./assets/ContagiosAct.png)
+![Mapa histórico de contagios de COVID-19 en España.](./assets/ContagiosAct.png){: width="500" height="500" loading="lazy"}
 
 ### Fallecidos en España
 
-![Mapa histórico de fallecimientos por COVID-19 en España.](./assets/FallecidosAct.png)
+![Mapa histórico de fallecimientos por COVID-19 en España.](./assets/FallecidosAct.png){: width="500" height="500" loading="lazy"}
 
 Evolución
 ---------
@@ -89,22 +89,22 @@ utiliza la [galería de mapas]({{ '/Galeria' | relative_url }}).
 ### Evolución de los casos en España
 {: id="evolución-casos-en-españa"}
 
-![Animación histórica de los casos de COVID-19 en España.](./assets/Casos.gif)
+![Animación histórica de los casos de COVID-19 en España.](./assets/Casos.gif){: width="500" height="500" loading="lazy"}
 
 ### Evolución de las hospitalizaciones por 100.000 habitantes
 {: id="evolución-hospitalizados-por-100000-habitantes"}
 
-![Animación histórica de hospitalizaciones por 100.000 habitantes en España.](./assets/RatioHosp.gif)
+![Animación histórica de hospitalizaciones por 100.000 habitantes en España.](./assets/RatioHosp.gif){: width="500" height="500" loading="lazy"}
 
 ### Evolución de los contagios en España
 {: id="evolución-contagios-en-españa"}
 
-![Animación histórica de contagios de COVID-19 en España.](./assets/Contagios.gif)
+![Animación histórica de contagios de COVID-19 en España.](./assets/Contagios.gif){: width="500" height="500" loading="lazy"}
 
 ### Evolución de los fallecimientos en España
 {: id="evolución-fallecidos-en-españa"}
 
-![Animación histórica de fallecimientos por COVID-19 en España.](./assets/Fallecidos.gif)
+![Animación histórica de fallecimientos por COVID-19 en España.](./assets/Fallecidos.gif){: width="500" height="500" loading="lazy"}
 
 ------------------------------------------------------------------------
 

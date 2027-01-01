@@ -110,20 +110,20 @@ file.copy(fpng, "./assets/RatioNuevosCasosAct.png", overwrite = TRUE)
 ### Casos por situación en España
 {: id="total-casos-por-situación-en-españa"}
 
-![Mapa histórico de casos de COVID-19 por comunidad autónoma, con recuperados, casos activos y fallecidos. La imagen muestra el 8 de abril de 2020.](./assets/CasosAct.png)
+<img src="./assets/CasosAct.png" alt="Mapa histórico de casos de COVID-19 por comunidad autónoma, con recuperados, casos activos y fallecidos. La imagen muestra el 8 de abril de 2020." width="500" height="500" loading="lazy">
 
 ### Hospitalizaciones por 100.000 habitantes
 {: id="hospitalizados-por-100000-habitantes"}
 
-![Mapa histórico de hospitalizaciones por 100.000 habitantes en España.](./assets/RatioHospAct.png)
+<img src="./assets/RatioHospAct.png" alt="Mapa histórico de hospitalizaciones por 100.000 habitantes en España." width="500" height="500" loading="lazy">
 
 ### Contagios en España
 
-![Mapa histórico de contagios de COVID-19 en España.](./assets/ContagiosAct.png)
+<img src="./assets/ContagiosAct.png" alt="Mapa histórico de contagios de COVID-19 en España." width="500" height="500" loading="lazy">
 
 ### Fallecidos en España
 
-![Mapa histórico de fallecimientos por COVID-19 en España.](./assets/FallecidosAct.png)
+<img src="./assets/FallecidosAct.png" alt="Mapa histórico de fallecimientos por COVID-19 en España." width="500" height="500" loading="lazy">
 
 ```{r Crea gifs, eval=FALSE, message=FALSE, warning=FALSE, include=FALSE}
 #Gifs
@@ -163,22 +163,22 @@ utiliza la [galería de mapas]({{ '/Galeria' | relative_url }}).
 ### Evolución de los casos en España
 {: id="evolución-casos-en-españa"}
 
-![Animación histórica de los casos de COVID-19 en España.](./assets/Casos.gif)
+<img src="./assets/Casos.gif" alt="Animación histórica de los casos de COVID-19 en España." width="500" height="500" loading="lazy">
 
 ### Evolución de las hospitalizaciones por 100.000 habitantes
 {: id="evolución-hospitalizados-por-100000-habitantes"}
 
-![Animación histórica de hospitalizaciones por 100.000 habitantes en España.](./assets/RatioHosp.gif)
+<img src="./assets/RatioHosp.gif" alt="Animación histórica de hospitalizaciones por 100.000 habitantes en España." width="500" height="500" loading="lazy">
 
 ### Evolución de los contagios en España
 {: id="evolución-contagios-en-españa"}
 
-![Animación histórica de contagios de COVID-19 en España.](./assets/Contagios.gif)
+<img src="./assets/Contagios.gif" alt="Animación histórica de contagios de COVID-19 en España." width="500" height="500" loading="lazy">
 
 ### Evolución de los fallecimientos en España
 {: id="evolución-fallecidos-en-españa"}
 
-![Animación histórica de fallecimientos por COVID-19 en España.](./assets/Fallecidos.gif)
+<img src="./assets/Fallecidos.gif" alt="Animación histórica de fallecimientos por COVID-19 en España." width="500" height="500" loading="lazy">
 
 ---
 
